@@ -3,6 +3,8 @@
 A small Physical AI project: a serving robot in a highway rest-stop ramen shop, a tour bus group of 20 to 30 guests,
 and children standing in the aisles. Claude Code built it from the shop owner's notes, written as a prompt.
 
+Video: [Same Serving Robot, Half the Wait](https://youtu.be/5Ww0L3aIDUk) (NovaPunk AI on YouTube)
+
 - **MuJoCo** (physics engine): the robot practises driving the aisles, 1,200 runs.
 - **World model**: a small neural network learns from those runs how long any move takes (off by less than 0.2 s).
 - **Monte Carlo**: thousands of random lunches make the crowd data nobody can measure in advance.
