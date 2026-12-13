@@ -1,0 +1,11 @@
+# Tested with Python 3.12 on Windows (CPU only)
+mujoco==4.1.0
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+matplotlib==3.11.2
+pillow==13.0.0
+imageio==2.38.2
+imageio-ffmpeg==0.8.2
+ipykernel==7.4.0
+nbconvert==7.18.0

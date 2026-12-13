@@ -1,0 +1,21 @@
+Good analysis. I'll take both ideas, but not with signs or the tour guide.
+Closing tables wastes seats for the next guests, and the guide is busy at a rest stop.
+The robot is already standing at the door and driving every aisle, and right now it can only say "Excuse me".
+So let the robot ask. Guests can't be forced, but they can be asked.
+
+Add these announcements to the robot and update the AI World Model:
+- When the group walks in: "Please take the front seats first. Your food comes faster!"
+- When serving starts: "For your safety, children, please take your seats."
+- On a blocked aisle, instead of "Excuse me": "For your safety, please take a seat!"
+
+As you said, a request was never simulated, so state the assumptions:
+- every group follows the first announcement,
+- half of the standing children follow the second.
+
+Then, as you offered, run it against last week's lunches: compare last week and this week on the same groups (same size, orders, cook times and children):
+- Last week: human fixed rules, guests at the window side.
+- This week: the AI World Model setting plus the announcements.
+Also show what each change adds on its own.
+
+Replay one group side by side in MuJoCo, from the moment they walk in.
+Under each side, show the serving time per bowl, and on this week's side, the efficiency against last week.

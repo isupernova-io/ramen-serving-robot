@@ -1,0 +1,6 @@
+The new AI setting cut the serving time by 24% on last week's lunches.
+Read the results in the notebook, especially the cost map.
+
+We can't add staff, and we can't change the kitchen, the menu or the tables.
+Beyond the robot setting, what could cut the serving time further?
+Give me your top two ideas, and why the results point to them.

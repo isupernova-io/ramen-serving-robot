@@ -1,0 +1,43 @@
+Build a new AI model for the serving robot in a highway rest-stop ramen shop, as a Jupyter notebook and Python modules.
+
+SITUATION (from running the shop)
+- Snow is coming and a tour bus is likely. A tour bus brings 20 or more guests, up to 30, all at once.
+- 12 tables of 4: more seats than one group. At a rest stop, guests take the window seats first, for the view.
+- Children in tour groups stand and run around in the aisles. Some are busy playing and do not notice the robot.
+- In a rush we cook only the 4 best sellers: Shin ramyun (5 min), Buldak fried noodles (6 min),
+  tteok-mandu ramen (7 min), tonkotsu ramen (8 min). Cook times vary a little.
+- No extra serving staff.
+
+LAST WEEK'S PROBLEM (the old robot setting: human fixed rules)
+- Orders in the order received, nearest table first, one table per trip.
+- One route, down the middle aisle.
+- The only thing the robot could say was "Excuse me". Then it waited until the child moved.
+- Serving took far too long.
+
+THIS WEEK'S PREPARATION
+- Tables moved so the robot can go around: an aisle on every side of every table.
+
+THE ROBOT (physical limits)
+- Not a humanoid: a wheeled serving robot. It drives along the aisles in 4 directions and turns in place.
+- Tray of up to 4 bowls. Loading takes 4 s and handing over takes 5 s, always.
+- When someone is in the way, its sensor stops it. It says "Excuse me" and waits at least 5 s.
+  People step aside in about 10 s.
+- If the aisle is still blocked after 10 s, it takes another aisle.
+
+SHOP RULES
+- Each table orders once.
+- Same dish: the table that ordered first is served first.
+- Each trip takes the shortest route.
+
+SCORE
+- Serving time: from the moment a bowl is ready at the counter until it is on the guest's table.
+
+BUILD
+1. The shop and the robot in MuJoCo. Collect driving data and train a world model that predicts move times.
+2. Standing children cannot be predicted, so make crowd data with Monte Carlo
+   and draw a cost map: crowd x seating.
+3. Try every robot setting (bowls per trip, wait for one more bowl, hold a table, route) with Monte Carlo.
+   Keep the one with the shortest serving time.
+4. Compare it with last week's setting on last week's lunches: how much serving time does it save?
+5. Turn the results into business insights.
+6. Replay one crowded lunch in MuJoCo as a video, old setting and new setting side by side.
